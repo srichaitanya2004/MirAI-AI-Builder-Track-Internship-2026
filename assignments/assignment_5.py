@@ -101,7 +101,7 @@ def fetch_pollinations_image(prompt, index):
     try:
         encoded_prompt = urllib.parse.quote(prompt)
         url = f"https://image.pollinations.ai/prompt/{encoded_prompt}?width=1024&height=576&seed=42"
-        response = requests.get(url, timeout=12)
+        response = requests.get(url, timeout=16)
         
         if response.status_code == 200:
             os.makedirs("images_cache", exist_ok=True)
